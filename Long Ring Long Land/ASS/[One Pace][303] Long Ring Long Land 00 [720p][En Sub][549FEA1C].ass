@@ -1,0 +1,44 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,42,&H00FFFFFF,&H000000FF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,24,24,136,1
+Style: Aside,Microsoft YaHei,36,&H00B8F1FF,&H000000FF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,2.6,1,8,24,24,139,1
+Style: Caption,Microsoft YaHei,34,&H00B8F1FF,&H000000FF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,2.6,1,8,24,24,26,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.77,0:00:05.32,Default,,0,0,0,,大伙儿，扬帆起航！去下一座岛！
+Dialogue: 0,0:00:05.69,0:00:07.57,Default,,0,0,0,,哇！等一下，路飞！
+Dialogue: 0,0:00:07.57,0:00:09.28,Default,,0,0,0,,先让我们喘口气吧！
+Dialogue: 0,0:00:09.28,0:00:10.78,Default,,0,0,0,,别忘了这里是什么地方！
+Dialogue: 0,0:00:10.78,0:00:14.62,Default,,0,0,0,,在这片海上掉以轻心，可走不了多远
+Dialogue: 0,0:00:15.16,0:00:17.37,Default,,0,0,0,,什么意思？
+Dialogue: 0,0:00:17.37,0:00:19.96,Default,,0,0,0,,从刚才起，海浪就有点不对劲
+Dialogue: 0,0:00:19.96,0:00:22.38,Default,,0,0,0,,大家快动起来！左满舵！
+Dialogue: 0,0:00:22.38,0:00:24.30,Default,,0,0,0,,好，娜美！
+Dialogue: 0,0:00:36.06,0:00:37.12,Default,,0,0,0,,来了！
+Dialogue: 0,0:00:37.68,0:00:39.19,Default,,0,0,0,,全速前进！
+Dialogue: 0,0:00:39.52,0:00:40.69,Default,,0,0,0,,这下不妙了！
+Dialogue: 0,0:00:40.69,0:00:43.02,Default,,0,0,0,,浪里有东西！
+Dialogue: 0,0:00:43.02,0:00:43.82,Default,,0,0,0,,什么？！
+Dialogue: 0,0:00:44.27,0:00:46.11,Default,,0,0,0,,是海猴子！
+Dialogue: 0,0:01:02.83,0:01:05.04,Default,,0,0,0,,中将！没找到人！
+Dialogue: 0,0:01:05.04,0:01:07.42,Default,,0,0,0,,光说一句“没找到”有什么用？！
+Dialogue: 0,0:01:07.42,0:01:09.30,Default,,0,0,0,,他到底跑哪儿去了？！
+Dialogue: 0,0:01:09.30,0:01:11.30,Default,,0,0,0,,连自行车也不见了……
+Dialogue: 0,0:01:11.30,0:01:13.60,Default,,0,0,0,,他多半是……骑车出海了
+Dialogue: 0,0:01:13.60,0:01:15.47,Default,,0,0,0,,马上报告五老星！
+Dialogue: 0,0:01:15.47,0:01:16.76,Default,,0,0,0,,是！
+Dialogue: 0,0:01:19.73,0:01:21.64,Default,,0,0,0,,哎呀，抱歉啊
+Dialogue: 0,0:01:26.40,0:01:28.82,Default,,0,0,0,,又是那家伙？
+Dialogue: 0,0:01:28.82,0:01:30.67,Default,,0,0,0,,八成是去观光了吧
+Dialogue: 0,0:01:31.20,0:01:32.28,Default,,0,0,0,,真让人头疼
+Dialogue: 0,0:01:32.61,0:01:36.24,Default,,0,0,0,,他就不能有点大将的样子吗？
+Dialogue: 0,0:01:36.24,0:01:39.29,Default,,0,0,0,,不能再由着他胡来了
+Dialogue: 0,0:01:39.91,0:01:42.87,Default,,0,0,0,,毕竟他可是海军本部最高战力之一……
+Dialogue: 0,0:01:42.87,0:01:45.29,Default,,0,0,0,,海军大将青雉
+Dialogue: 0,0:01:49.92,0:01:51.80,Default,,0,0,0,,这么看来……
+Dialogue: 0,0:01:51.80,0:01:55.22,Default,,0,0,0,,他们一家子就没一个省油的灯啊……
