@@ -1,6 +1,6 @@
 # One Pace 中文字幕 | One Pace Chinese Subtitles
 
-《海贼王》（航海王 / ONE PIECE）**One Pace 精简版简体中文外挂字幕**，已发布 **6 个篇章、89 集**。每集均提供 ASS 和 SRT 两种格式，可免费下载。
+《海贼王》（航海王 / ONE PIECE）**One Pace 精简版简体中文外挂字幕**，已发布 **7 个篇章、114 集**。每集均提供 ASS 和 SRT 两种格式，可免费下载。
 
 **[下载全部字幕 ZIP](https://github.com/Seirin-Liu/one-pace-chinese-subtitles/archive/refs/heads/main.zip)** · [按篇章下载](#downloads) · [使用方法](#setup) · [English](#english) · [反馈问题](https://github.com/Seirin-Liu/one-pace-chinese-subtitles/issues/new)
 
@@ -8,7 +8,7 @@ One Pace 是粉丝重新剪辑的《海贼王》动画版本，通过精简重�
 
 繁體中文讀者若在找《海賊王》（《航海王》）One Pace 字幕，這裡提供的是**簡體中文字幕**，目前沒有繁體版。
 
-Unofficial **Simplified Chinese subtitles (zh-CN)** for One Pace, a fan edit of the One Piece anime. Download ASS or SRT files for 89 episodes across six arcs. Videos are not included.
+Unofficial **Simplified Chinese subtitles (zh-CN)** for One Pace, a fan edit of the One Piece anime. Download ASS or SRT files for 114 episodes across seven arcs. Videos are not included.
 
 <a id="downloads"></a>
 ## 字幕下载与制作进度
@@ -23,6 +23,7 @@ Unofficial **Simplified Chinese subtitles (zh-CN)** for One Pace, a fan edit of 
 | 空岛 | Skypiea | 01–25 | 25 集 | [ASS](Skypiea/ASS) · [SRT](Skypiea/SRT) |
 | 长链岛 | Long Ring Long Land | 00–06 | 7 集 | [ASS](Long%20Ring%20Long%20Land/ASS) · [SRT](Long%20Ring%20Long%20Land/SRT) |
 | 水之七都（水之都） | Water Seven | 01–20 | 20 集 | [ASS](Water%20Seven/ASS) · [SRT](Water%20Seven/SRT) |
+| 司法岛 | Enies Lobby | 01–25 | 25 集 | [ASS](Enies%20Lobby/ASS) · [SRT](Enies%20Lobby/SRT) |
 
 长链岛从 **00** 开始编号，共 7 集。下载整个仓库后，可按 `篇章 / 格式 / 单集字幕` 查找文件。
 
@@ -30,7 +31,6 @@ Unofficial **Simplified Chinese subtitles (zh-CN)** for One Pace, a fan edit of 
 
 | 篇章 | 当前进度 |
 | --- | --- |
-| 司法岛（Enies Lobby） | 01–25 集已在本地制作，待发布 |
 | 东海、颠倒山、威士忌山峰、小花园 | 暂未收录 |
 | 司法岛后篇、恐怖三桅帆船、香波地群岛 | 暂未收录 |
 | 女儿岛、推进城、顶上战争、战后篇 | 暂未收录 |
@@ -65,7 +65,10 @@ One Pace 重新剪辑过画面，集号和时间轴与电视动画不同。即�
 
 **字幕校对到什么程度了？**
 
-加雅、空岛、长链岛和水之七都已分段校对，仍可能有机翻误译。长链岛第 01–06 集的英文底稿来自画面识别，可能存在漏字或漏句。磁鼓岛第 03、04、07、08 集的 ASS 与 SRT 条目数不同，保留了各自版本。
+- 水之七都 01–20 集、司法岛 01–10 集已对照 [One Pace 日语字幕](https://github.com/one-pace/one-pace-public-subtitles/tree/7297a12f7cbacd512779ed1363ed0c3812e2d4b9/main) 核对时间轴，重点校正误译、人物语气和招式。英文字幕用于辅助理解。
+- 司法岛 11–25 集在本次核对的仓库版本中未找到日语字幕。该部分和长链岛 01–06 集的英文底稿来自画面识别，可能有漏句或识别错误。
+- 加雅、空岛和长链岛已分段校对。各篇仍可能存在误译，欢迎反馈。
+- 磁鼓岛第 03、04、07、08 集的 ASS 与 SRT 条目数不同，保留了各自版本。
 
 ## 参与贡献
 
@@ -86,4 +89,4 @@ Corrections are welcome. [Open an issue](https://github.com/Seirin-Liu/one-pace-
 
 ## 来源与免责声明
 
-英文字幕参考 [One Pace 公开字幕项目](https://github.com/one-pace/one-pace-public-subtitles)。本项目由爱好者独立整理，与 One Pace 团队及《海贼王》官方无隶属关系。仓库仅提供字幕和说明，不提供视频。相关作品权利归各自权利人所有。
+日语和英语字幕参考 [One Pace 公开字幕项目](https://github.com/one-pace/one-pace-public-subtitles)。本项目由爱好者独立整理，与 One Pace 团队及《海贼王》官方无隶属关系。仓库仅提供字幕和说明，不提供视频。相关作品权利归各自权利人所有。
